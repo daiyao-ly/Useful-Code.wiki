@@ -1,3 +1,9 @@
+Status: 
+order_status: shopee admin 里面的左边的status
+logistics_status: shopee admin 里面中间的status
+SLS-Status: shopee logistics system 里面的绿色status
+[SLS-Status](https://api.sls.shopee.ph/admin/logistic/117698096205)
+
 1. Before payment and COD order cancellation: final BE status=invalid.
 2. After payment (incl. buyer cancellation, seller cancellation, and system cancellation): final BE status=cancel.
 > Buyer cancellation: before seller click ' arrange shipment'?
