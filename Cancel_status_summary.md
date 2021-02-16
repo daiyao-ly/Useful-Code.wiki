@@ -1,6 +1,6 @@
 Status: 
-order_status: shopee admin 里面的左边的status
-logistics_status: shopee admin 里面中间的status
+[order-Status](https://admin.shopee.ph/order/basic/84860300/49935499051140/): shopee admin 里面的左边的status
+[Logistics_status](https://admin.shopee.ph/order/basic/84860300/49935499051140/): shopee admin 里面中间的status
 SLS-Status: shopee logistics system 里面的绿色status
 [SLS-Status](https://api.sls.shopee.ph/admin/logistic/117698096205)
 
